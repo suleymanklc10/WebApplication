@@ -1,0 +1,28 @@
+Django Project Setup Instructions
+
+After installing Python, follow these steps to set up your Django project:
+
+1. Open Command Prompt and navigate to your project folder:
+   cd c:\Users\artun\OneDrive\Desktop\Taylan\Taylan 1
+
+2. Create a virtual environment:
+   python -m venv venv
+
+3. Activate the virtual environment:
+   venv\Scripts\activate
+
+4. Install Django:
+   pip install -r requirements.txt
+
+5. Create the Django project (replace XXX with your student ID):
+   django-admin startproject siteXXX .
+
+6. Create the core application:
+   python manage.py startapp core
+
+7. Configure the project as per the instructions in the files provided.
+
+8. Run the development server:
+   python manage.py runserver
+
+9. Access your site at http://127.0.0.1:8000/
